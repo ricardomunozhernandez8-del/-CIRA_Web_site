@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CIRA_index_V.1</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Headland+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="imgs/Logo_CIRA.png">
+
+  <style>
+    /* --- Fondo de imágenes con fade --- */
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      height: 100vh;
+      font-family: 'Headland One', serif;
+      position: relative;
+      color: #000;
+    }
+
+    /* Contenedor del slideshow */
+    #fondo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    #fondo img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: fade 25s infinite;
+    }
+
+    #fondo img:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    #fondo img:nth-child(2) {
+      animation-delay: 5s;
+    }
+
+    #fondo img:nth-child(3) {
+      animation-delay: 10s;
+    }
+
+    #fondo img:nth-child(4) {
+      animation-delay: 15s;
+    }
+
+    #fondo img:nth-child(5) {
+      animation-delay: 20s;
+    }
+
+    @keyframes fade {
+      0% {
+        opacity: 0;
+      }
+
+      5% {
+        opacity: 1;
+      }
+
+      20% {
+        opacity: 1;
+      }
+
+      25% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    /* --- Contenido principal --- */
+    header,
+    main,
+    footer {
+      background: transparent !important;
+    }
+
+    header {
+      margin-top: 10px;
+    }
+
+    .card {
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(5px);
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-texto {
+      background-color: #9E0A0D;
+      color: white;
+      border: none;
+      width: 100%;
+      padding: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: 'Headland One', serif;
+      transition: background-color 0.3s ease;
+    }
+
+    .card-texto:hover {
+      background-color: #4D0B1B;
+    }
+
+    footer {
+      color: white;
+      padding: 15px 0;
+      text-shadow: 1px 1px 2px black;
+    }
+
+    h1,
+    h3,
+    p {
+      color: white;
+      text-shadow: 1px 1px 2px black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Fondo dinámico -->
+  <div id="fondo">
+    <img src="imgs/T1.jpg" alt="fondo1">
+    <img src="imgs/T2.jpg" alt="fondo2">
+    <img src="imgs/T3.jpg" alt="fondo3">
+    <img src="imgs/T4.jpg" alt="fondo4">
+    <img src="imgs/T5.jpg" alt="fondo5">
+  </div>
+
+  <!-- Encabezado -->
+  <header class="container-fluid p-0">
+    <div class="row m-0">
+      <div class="col-2 d-flex justify-content-center align-items-center"
+        style="background-color: #4D0B1B; height: 120px;">
+        <img src="imgs/Logo_CIRA.png" class="header-img" alt="Logo Izquierdo">
+      </div>
+
+      <div class="col-8 d-flex flex-column justify-content-center align-items-center text-center"
+        style="background-color: #9E0A0D; min-height: 120px;">
+        <h1 class="fw-bold mb-0"
+          style="font-family: 'Cormorant SC', serif; font-size: 22px; line-height: 1.2;">
+          CENTRO DE INVESTIGACIÓN EN<br />
+          REPRODUCCIÓN ANIMAL<br />
+          CIRA
+        </h1>
+      </div>
+
+      <div class="col-2 d-flex justify-content-center align-items-center"
+        style="background-color: #4D0B1B; height: 120px;">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <img src="imgs/logo 1.png" class="header-img" alt="Logo Derecho">
+          <h3 class="fw-bold text-white">UATX</h3>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cuerpo -->
+  <main class="container my-5">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imgs/conocenos_escalada.jpeg" alt="Conócenos">
+          <button class="card-texto" onclick="redirigir('conocenosCISA.html')">Conócenos</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imgs/Oferta_Educativa_escalada.png" alt="Oferta Educativa">
+          <button class="card-texto" onclick="redirigir('oferta_educativa.html')">Oferta Educativa</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imgs/difusion_escalada.png" alt="Difusión y Vinculación">
+          <button class="card-texto" onclick="redirigir('difusion_vinculacion.html')">Difusión y Vinculación</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imgs/neurologia_escalada.png" alt="Lab. Neurología">
+          <button class="card-texto" onclick="redirigir('lab_neuro_conducta.html')">
+            Laboratorio de Neurobiología y Conducta Animal, Sede Ixtacuixtla
+          </button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imgs/neuropatia_escalada.png" alt="Lab. de Neuropatología">
+          <button class="card-texto" onclick="redirigir('lab_neuros.html')">
+            Laboratorio de Neuroendocrinología y Neuropatología
+          </button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imgs/Investigadores_escalada.jpeg" alt="Investigadores">
+          <button class="card-texto" onclick="redirigir('InvestigadorsCIRA.html')">
+            Investigadores
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="container-fluid text-center mt-5">
+    <p class="mb-0">© 2025 CIRA. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    function redirigir(url) {
+      window.location.href = url;
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

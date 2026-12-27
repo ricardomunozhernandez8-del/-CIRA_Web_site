@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/jpeg" href="C:\Users\rixar\OneDrive\Desktop\Universidad UATx Primavera2025\SS\imgs\LogoCIRA.png" />
+  <title>Investigadores V.1</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Headland+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Estilos generales */
+    .titulo-uatx {
+      font-family: 'Anton', sans-serif;
+      font-weight: 900;
+      font-size: 36px;
+      color: white;
+      margin-top: 0.2rem;
+      text-transform: uppercase;
+    }
+
+    header {
+      background-color: #9E0A0D;
+      padding: 1rem 0;
+    }
+
+    footer {
+      background-color: #4C4D52;
+      padding: 1rem 0;
+      color: white;
+    }
+
+    .header-img {
+      max-height: 80px;
+    }
+
+    h1 {
+      margin: 0;
+      color: #FFFFFF;
+      font-family: 'Cormorant SC', serif;
+    }
+
+    .logo-box {
+      background-color: #510C1B;
+      display: inline-block;
+      padding: 5px;
+      border-radius: 8px;
+    }
+
+    /* Tarjeta Investigador */
+    .investigador {
+      width: 100%;
+      max-width: 900px;
+      margin: auto;
+      border: none;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    /* Efecto hover */
+    .investigador:hover {
+      transform: scale(1.05);
+    }
+
+    .investigador-header {
+      background-color: #77001B;
+      color: white;
+      font-family: 'Georgia', serif;
+      font-size: 1.2rem;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .investigador-body {
+      background-color: #A1606F;
+      height: 150px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Imagen dentro del investigador */
+    .investigador-body img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .investigador::after {
+      content: '';
+      display: block;
+      background-color: #77001B;
+      height: 30px;
+    }
+
+    /* Cursor tipo mano para el investigador 12 */
+    .clickable {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Encabezado -->
+  <header class="container-fluid p-0">
+    <div class="row m-0">
+      <!-- Cuadro vino con escudo -->
+      <div class="col-2 d-flex justify-content-center align-items-center" style="background-color: #4D0B1B; height: 120px;">
+        <img src="/cisa/escudocira.png" alt="Escudo CIRA" style="max-height: 80px; border-radius: 50%;" />
+      </div>
+
+      <!-- Título central -->
+      <div class="col-8 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: #9E0A0D; min-height: 120px;">
+        <h1 class="text-white fw-bold mb-0" style="font-family: 'Cormorant SC', serif; font-size: 22px; line-height: 1.2;">
+          CENTRO DE INVESTIGACIÓN EN<br />
+          REPRODUCCIÓN ANIMAL<br />
+          CIRA
+        </h1>
+      </div>
+
+      <!-- Logo universidad + UATX -->
+      <div class="col-2 d-flex justify-content-center align-items-center" style="background-color: #4D0B1B; height: 120px;">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <img src="cisa/logo 1.png" alt="Escudo UATX" style="max-height: 80px; border-radius: 50%;" />
+          <span class="titulo-uatx">UATX</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cuerpo -->
+  <main class="container my-5">
+    <!-- Contenedor de investigadores -->
+    <div class="container my-4">
+      <div class="row g-3">
+        <!-- Investigador 1 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dr. Kurt Huffman</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 2 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dra. Ana María González</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 3 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">M.C. Roberto Méndez</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 4 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dr. Luis Fernando Pérez</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 5 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dra. Carla Jiménez</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 6 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dr. Mario Ramírez</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 7 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dra. Fernanda Ruiz</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 8 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">M.V.Z. José Medina</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 9 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dr. Andrés Salazar</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 10 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dra. Ivonne Trujillo</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 11 -->
+        <div class="col-6 col-md-3">
+          <div class="investigador">
+            <div class="investigador-header">Dr. Pablo Duarte</div>
+            <div class="investigador-body"></div>
+          </div>
+        </div>
+
+        <!-- Investigador 12 con imagen y redirección -->
+        <div class="col-6 col-md-3">
+          <div class="investigador clickable" id="investigadorHiram">
+            <div class="investigador-header">Dr. Hiram Tendilla Beltrán</div>
+            <div class="investigador-body">
+              <!-- Imagen del investigador 12 -->
+              <img src="C:/Users/rixar/OneDrive/Desktop/Universidad UATx Primavera2025/SS/fot.png" alt="Foto de Dr. Hiram Tendilla Beltrán">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Botón alineado a la derecha -->
+  <div class="container my-4 text-end">
+    <button id="botonFinal" class="btn text-white px-4 py-2 fw-bold" style="background-color: #9E0A0D; font-family: Calibri, sans-serif;">
+      Regresar
+    </button>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="container-fluid text-center">
+    <p class="mb-0">© 2025 Mi Sitio. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Cambio de color para el botón regresar
+    document.getElementById('botonFinal').addEventListener('click', function () {
+      this.style.backgroundColor = '#4C4D52';
+    });
+
+    // Redirección para el Investigador 12
+    document.getElementById('investigadorHiram').addEventListener('click', function () {
+      window.location.href = "Users/rixar/OneDrive/Desktop/Universidad%20UATx%20Primavera2025/SS/investigador_HiramTendillaBeltrán.html";
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

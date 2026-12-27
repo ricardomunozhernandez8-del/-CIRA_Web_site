@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Investigadores V.12</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Headland+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+
+  <style>
+    .titulo-uatx {
+      font-family: 'Anton', sans-serif;
+      font-weight: 900;
+      font-size: 36px;
+      color: white;
+      margin-top: 0.2rem;
+      text-transform: uppercase;
+    }
+
+    header {
+      background-color: #9E0A0D;
+      padding: 1rem 0;
+    }
+
+    footer {
+      background-color: #4C4D52;
+      padding: 1rem 0;
+      color: white;
+    }
+
+    .header-img {
+      max-height: 80px;
+    }
+
+    h1 {
+      margin: 0;
+      color: #FFFFFF;
+      font-family: 'Cormorant SC', serif;
+    }
+
+    h3 {
+      margin: 0;
+      color: #FFFFFF;
+    }
+	
+	.h3Investigador{
+    font-size: 20px;
+      font-family: 'Headland One', serif;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    color: #510C1B;
+	}
+
+    .logo-box {
+      background-color: #510C1B;
+      display: inline-block;
+      padding: 5px;
+      border-radius: 8px;
+    }
+
+    .titulo {
+      font-size: 20px;
+      font-family: 'Headland One', serif;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+      color: #000;
+    }
+
+    .texto {
+      font-size: 16px;
+      font-family: 'Headland One', serif;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+      color: #000;
+      text-align: justify;
+    }
+
+    /* ===== Sección central ===== */
+    .contenedor-investigador {
+      display: flex;
+      gap: 20px;
+    }
+
+    /* Cuadro izquierdo */
+    .cuadro-izquierdo {
+      width: 250px;
+      background-color: #4D0B1B;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-radius: 4px;
+      padding: 10px;
+    }
+
+    .cuadro-izquierdo h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+	
+.cuadro-derecho {
+  flex: 1;
+  background-color: #3d0f0f;
+  border-radius: 10px;
+  padding: 15px;
+  width: 400px;          /* Tamaño fijo horizontal original */
+  height: 400px;         /* Tamaño fijo vertical original */
+  overflow-y: auto;      /* Scroll interno */
+  box-sizing: border-box;
+}
+
+
+
+    .foto-box {
+      background-color: #A06C74;
+      width: 100%;
+      height: 500px;
+      border-radius: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .foto-box img {
+      width: 100%;
+      height: 90%;
+      object-fit: cover;
+      border-radius: 1px;
+    } 
+
+    /* Cuadro derecho */
+    .cuadro-derecho {
+      flex: 1;
+      background-color: #d3d3d3;
+      border-radius: 10px;
+      padding: 15px;
+      min-width: 700px;  
+      min-height: 600px;
+    }
+
+    /* Botón regresar */
+    .contenedor-boton {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 20px;
+    }
+
+    #botonFinal {
+      background-color: #9E0A0D;
+      font-family: Calibri, sans-serif;
+      border: none;
+    }
+
+    #botonFinal:hover {
+      background-color: #7A0709;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="container-fluid p-0">
+    <div class="row m-0">
+      <!-- Cuadro vino con escudo -->
+      <div class="col-2 d-flex justify-content-center align-items-center" style="background-color: #4D0B1B; height: 120px;">
+        <img src="cisa/escudocisa.png" alt="Escudo CIRA" style="max-height: 80px; border-radius: 50%;" />
+      </div>
+
+      <!-- Título central -->
+      <div class="col-8 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: #9E0A0D; min-height: 120px;">
+        <h1 class="text-white fw-bold mb-0" style="font-family: 'Cormorant SC', serif; font-size: 22px; line-height: 1.2;">
+          CENTRO DE INVESTIGACIÓN EN<br />
+          REPRODUCCIÓN ANIMAL<br />
+          CIRA
+        </h1>
+      </div>
+
+      <!-- Logo universidad + UATX -->
+      <div class="col-2 d-flex justify-content-center align-items-center" style="background-color: #4D0B1B; height: 120px;">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <img src="cisa/logo 1.png" alt="Escudo UATX" style="max-height: 80px; border-radius: 50%;" />
+          <span class="titulo-uatx">UATX</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cuerpo -->
+  <main class="container my-5">
+        <div class="contenedor-investigador">
+      <!-- Lado Izquierdo -->
+      <div class="cuadro-izquierdo">
+        <h3>María de los Angeles Jimenéz Estrada</h3>
+        <div class="foto-box">
+          <img src="/Foto.png" alt="Foto de María de los angeles Jimenéz Estrada">
+        </div>
+      </div>
+
+      <!-- Lado Derecho -->
+      <div class="cuadro-derecho">
+
+        <h3 class="h3Investigador">Grados académicos</h3>
+        <ul class="texto">
+          <li>Licenciatura en Biología agropecuaría</li>
+          <li>Maestría en Biología de la Reproducción</li>
+          <li>Doctorado en Neuroetología</li>
+        </ul>
+
+        <h3 class="h3Investigador">Estancias de investigación</h3>
+        <ul class="texto">
+          <li>Estancia para aprendizaje de técnica de autorradiografía, Emory University, Yerkes National Primate Center. 2013</li>
+          <li>Estancia para la realización del proyecto de investigación OTA, Emory University, Yerkes National Primate Centrer. 2014</li>
+        </ul>
+
+        <h3 class="h3Investigador">Líneas de investigación</h3>
+        <ul class="texto">
+          <li>Estudio de la conducta maternal de conejas y ratas en distintos paradigmas experimentales. </li>
+          <li>Estudio de los ritmos biológicos de la coneja por medio de la sincronización.</li>
+          <li>Estudio de la conducta maternal de ratas autistas y su plasticidad neural.</li>
+          <li>Estudio de la interacción social de las ratas autistas y su implicación en la plasticidad dendrítica</li>
+        </ul>
+		<h3 class="h3Investigador">Información general</h3>
+		<p class="texto">
+		Cuento con la licenciatura en biología agropecuaria, una maestría en biología de la reproducción (UATx) y un doctorado en neuroetología (UV). Siempre me he mantenido actualizada en el área de mi competencia, mediante la asistencia a cursos, simposios y talleres; he realizado estancias en un laboratorio de Yerkes en Atlanta para poder implementar técnicas (auto radiografía) y colaboraciones nuevas en el laboratorio, he presentado mi trabajo científico en diferentes congresos, nacionales e internacionales. Cuento con publicaciones en revistas indexadas. He sido parte de comités en exámenes de grado (licenciatura y maestría). Además, he realizado actividades de docencias en diferentes grados académicos. Durante mi trayectoria en investigación científica, he aprendido y utilizado técnicas como la de inmunocitoquímica, lesiones 
+		intracerebrales, observaciones conductuales en relación a la conducta maternal y social de conejas y ratas. He realizado estudios de ritmos biológicos en ratas y en conejos principalmente con el uso de alimento como sincronizador. Actualmente realizo estudios sobre conducta maternal y social en ratas A-like.
+		</p>
+        <h3 class="h3Investigador">Trabajos recientes</h3>
+        <ul class="texto">
+          <li>Oxytocin antagonist does not disrupt rabbit maternal behavior despite binding to brain oxytocin receptors..</li>
+          <li>Angeles Jiménez1, Pedro Jiménez1, Kiyoshi Inoue2, Larry J. Young2, Gabriela González-Mariscal1, J Neuroendocrinol. 2023 July; 35(7): e13236. doi:10.1111/jne.13236. </li>
+          <li>Centro de Investigación en Reproducción Animal, CINVESTAV-Universidad Autónoma de Tlaxcala.</li>
+          <li>Silvio O. Conte Center for Oxytocin and Social Cognition, Center for Translational Social Neuroscience, Department of Psychiatry and Behavioral Sciences, Emory National Primate Research Center, Emory University, Atlanta, GA 30329, USA</li>
+        </ul>
+
+        <h3 class="h3Investigador">Docencia y formación de recursos humanos</h3>
+		<p class="texto">Cursos impartidos de metodología de la investigación y salud ambiental en la maestría en ciencias en sistema del ambiente de la UATx</p>	
+      </div>
+    </div>
+  </main>
+
+  <!-- Botón alineado a la derecha -->
+  <div class="container my-4 text-end">
+    <button class="btn" onclick="redirigir('cira.html')">
+      Regresar
+    </button>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="container-fluid text-center">
+    <p class="mb-0">© 2025 Centro de Investigación en Reproducción Animal - UATX. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('botonFinal').addEventListener('click', function () {
+      this.style.backgroundColor = '#4C4D52';
+    });
+  </script>
+  <script>
+    function redirigir(url) {
+      window.location.href = url;
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

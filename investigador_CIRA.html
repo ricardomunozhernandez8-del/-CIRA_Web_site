@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Investigadores V.1</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Headland+One&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+
+  <style>
+    .titulo-uatx {
+      font-family: 'Anton', sans-serif;
+      font-weight: 900;
+      font-size: 36px;
+      color: white;
+      margin-top: 0.2rem;
+      text-transform: uppercase;
+    }
+
+    header {
+      background-color: #9E0A0D;
+      padding: 1rem 0;
+    }
+
+    footer {
+      background-color: #4C4D52;
+      padding: 1rem 0;
+      color: white;
+    }
+
+    .header-img {
+      max-height: 80px;
+    }
+
+    h1 {
+      margin: 0;
+      color: #FFFFFF;
+      font-family: 'Cormorant SC', serif;
+    }
+
+    h3 {
+      margin: 0;
+      color: #FFFFFF;
+    }
+
+    .logo-box {
+      background-color: #510C1B;
+      display: inline-block;
+      padding: 5px;
+      border-radius: 8px;
+    }
+
+    .titulo {
+      font-size: 20px;
+      font-family: 'Headland One', serif;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+      color: #000;
+    }
+
+    .texto {
+      font-size: 16px;
+      font-family: 'Headland One', serif;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+      color: #000;
+      text-align: justify;
+    }
+
+    /* ===== Sección central ===== */
+    .contenedor-investigador {
+      display: flex;
+      gap: 20px;
+    }
+
+    /* Cuadro izquierdo */
+    .cuadro-izquierdo {
+      width: 250px;
+      background-color: #4D0B1B;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-radius: 4px;
+      padding: 10px;
+    }
+
+    .cuadro-izquierdo h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .foto-box {
+      background-color: #A06C74;
+      width: 100%;
+      height: 250px;
+      border-radius: 20px;
+    }
+
+    /* Cuadro derecho */
+    .cuadro-derecho {
+      flex: 1;
+      background-color: #d3d3d3;
+      border-radius: 10px;
+      padding: 15px;
+      min-height: 250px;
+    }
+
+    /* Botón regresar */
+    .contenedor-boton {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 20px;
+    }
+
+    #botonFinal {
+      background-color: #9E0A0D;
+      font-family: Calibri, sans-serif;
+      border: none;
+    }
+
+    #botonFinal:hover {
+      background-color: #7A0709;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="container-fluid p-0">
+    <div class="row m-0">
+      <!-- Cuadro vino con escudo -->
+      <div class="col-2 d-flex justify-content-center align-items-center" style="background-color: #4D0B1B; height: 120px;">
+        <img src="cisa/escudocisa.png" alt="Escudo CIRA" style="max-height: 80px; border-radius: 50%;" />
+      </div>
+
+      <!-- Título central -->
+      <div class="col-8 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: #9E0A0D; min-height: 120px;">
+        <h1 class="text-white fw-bold mb-0" style="font-family: 'Cormorant SC', serif; font-size: 22px; line-height: 1.2;">
+          CENTRO DE INVESTIGACIÓN EN<br />
+          REPRODUCCIÓN ANIMAL<br />
+          CIRA
+        </h1>
+      </div>
+
+      <!-- Logo universidad + UATX -->
+      <div class="col-2 d-flex justify-content-center align-items-center" style="background-color: #4D0B1B; height: 120px;">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <img src="cisa/logo 1.png" alt="Escudo UATX" style="max-height: 80px; border-radius: 50%;" />
+          <span class="titulo-uatx">UATX</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CUERPO PRINCIPAL ===== -->
+  <main class="container my-5">
+    <div class="contenedor-investigador">
+      <!-- Lado Izquierdo -->
+      <div class="cuadro-izquierdo">
+        <h3>Dr. Kurt Huffman</h3>
+        <div class="foto-box"></div>
+      </div>
+
+      <!-- Lado Derecho -->
+      <div class="cuadro-derecho">
+        <p class="texto">
+          El Dr. Kurt Huffman es un investigador con amplia trayectoria en el área de reproducción animal.
+          Su trabajo ha contribuido significativamente al desarrollo de nuevas técnicas en biotecnología reproductiva,
+          así como a la formación de recursos humanos en el ámbito científico.
+        </p>
+        <p class="texto">
+          Ha colaborado en múltiples proyectos de investigación y cuenta con diversas publicaciones en revistas
+          científicas de prestigio internacional. Actualmente, dirige líneas de investigación relacionadas con
+          la mejora genética y la optimización de programas de reproducción asistida.
+        </p>
+      </div>
+    </div>
+
+    <!-- Botón regresar -->
+    <div class="contenedor-boton">
+      <button id="botonFinal" class="btn text-white px-4 py-2 fw-bold">
+        Regresar
+      </button>
+    </div>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="container-fluid text-center">
+    <p class="mb-0">© 2025 Centro de Investigación en Reproducción Animal - UATX. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('botonFinal').addEventListener('click', function () {
+      this.style.backgroundColor = '#4C4D52';
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
